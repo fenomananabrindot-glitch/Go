@@ -1,0 +1,6 @@
+{
+  "name": "Simulateur Tactique Go Goal",
+  "description": "Un simulateur tactique interactif et un générateur de stratégies pour le jeu Go Goal (grille 5x10). Conçu pour l'apprentissage des probabilités et l'expérimentation de schémas de jeu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
